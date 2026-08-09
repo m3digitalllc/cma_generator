@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#166534"/>
+  <g fill="none" stroke="#dcfce7" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <!-- wrench + check mark -->
+    <path d="M300 150a70 70 0 0 0-96 92L150 296l-40 40 46 46 40-40 54-54a70 70 0 0 0 92-96l-42 42-38-10-10-38z"/>
+    <path d="M330 300l40 40 70-84" stroke="#86efac"/>
+  </g>
+</svg>
